@@ -28,7 +28,7 @@ public class PayrollApp {
     //Outputs
         System.out.println("Name entered is: " + employeeName );
         System.out.println("Hours worked are: " + hoursWorked );
-        System.out.println("Hourly rate is: " + payRate);
+        System.out.println("Hourly rate is: " + payRate );
 
 
 
